@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-architectural-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D architectural simulation theme directory — SigmaOS component
 
 ## Component contract
 
