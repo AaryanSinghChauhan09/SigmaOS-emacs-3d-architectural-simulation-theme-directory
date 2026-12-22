@@ -4,7 +4,7 @@ Emacs 3D architectural simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-architectural-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
