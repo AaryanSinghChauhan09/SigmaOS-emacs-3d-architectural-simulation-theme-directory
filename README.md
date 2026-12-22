@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-architectural-simulation-theme-directory
 
-- **Description:** Emacs 3D architectural simulation theme directory — SigmaOS component
+- **Description:** Emacs 3D architectural simulation theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~339 non-empty LOC
 - **Tests:** `tests/` present

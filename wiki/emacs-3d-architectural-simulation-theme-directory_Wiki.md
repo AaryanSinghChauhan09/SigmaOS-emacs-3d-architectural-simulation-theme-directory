@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-architectural-simulation-theme-directory Component Wiki
 
-Emacs 3D architectural simulation theme directory — SigmaOS component
+Emacs 3D architectural simulation theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
